@@ -5,7 +5,7 @@ import { Crown, Ornament } from "@/components/site/Ornament";
 import { Button } from "@/components/ui/button";
 import vinoImg from "@/assets/vino-pomeranian-zon.jpg";
 import nachoImg from "@/assets/nacho-bloemen.jpg";
-import lunaImg from "@/assets/luna-nacho-kussen.jpg";
+import nachoHuisje from "@/assets/nacho-voor-zijn-huisje.jpg.asset.json";
 
 export const Route = createFileRoute("/over-ons")({
   head: () => ({
@@ -21,6 +21,8 @@ export const Route = createFileRoute("/over-ons")({
         property: "og:description",
         content: "Geboren uit liefde. Gedreven door ervaring. Gebouwd op verantwoordelijkheid.",
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: OverOns,
@@ -143,12 +145,12 @@ function OverOns() {
       {/* Luna */}
       <section className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-24 md:grid-cols-2 md:gap-20">
         <img
-          src={lunaImg}
-          alt="Luna en Nacho samen op een zacht kussen"
+          src={nachoHuisje.url}
+          alt="Nacho voor zijn houten huisje met zijn puppycursus-certificaat"
           loading="lazy"
           width={1440}
           height={1920}
-          className="aspect-[4/5] w-full object-cover object-[50%_65%] shadow-gold md:order-2"
+          className="aspect-[3/4] w-full object-cover shadow-gold md:order-2"
         />
         <div>
           <Chapter eyebrow="Luna" title="Een waardevolle toevoeging">

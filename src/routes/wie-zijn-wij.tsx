@@ -21,6 +21,8 @@ export const Route = createFileRoute("/wie-zijn-wij")({
         property: "og:description",
         content: "Wij zijn een gezin van 7 — onze honden rekenen we uiteraard mee.",
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: WieZijnWij,

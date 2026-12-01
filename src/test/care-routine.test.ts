@@ -1,11 +1,14 @@
 import { describe, expect, it } from "vitest";
-import { ageChoices, focusOptions } from "@/data/care";
+import { ageChoices, breedFacts, focusOptions } from "@/data/care";
 import { buildCareRoutine } from "@/lib/care-routine";
 
 const allTasks = (r: ReturnType<typeof buildCareRoutine>) =>
   r.routine.moments.flatMap((m) => m.tasks.map((t) => t.task));
 
 describe("verzorgingsroutine", () => {
+  it("the breed shoulder height is 18–24 cm", () => {
+    expect(breedFacts.find((f) => f.label === "Schofthoogte")?.value).toBe("18–24 cm");
+  });
   it("maakt voor elke leeftijd een routine zonder lege dagdelen", () => {
     for (const { months } of ageChoices) {
       const r = buildCareRoutine({ ageMonths: months, focus: [] });

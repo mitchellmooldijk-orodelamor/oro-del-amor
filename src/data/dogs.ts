@@ -1,5 +1,5 @@
-import nachoImg from "@/assets/nacho-dekreu-profiel-oro-del-amor.png";
-import lunaImg from "@/assets/luna-profiel-oro-del-amor.png";
+import nachoImg from "@/assets/nacho-profiel-bijgewerkt.png";
+import lunaImg from "@/assets/luna-profiel-bijgewerkt.png";
 
 export type Dog = {
   slug: string;
@@ -28,10 +28,10 @@ export const dogs: Dog[] = [
     facts: [
       { label: "Geslacht", value: "Reu" },
       { label: "Geboortedatum", value: "02-01-2026" },
-      { label: "Gewicht", value: "2,5 kg" },
+      { label: "Gewicht", value: "2,2 kg" },
       { label: "Schofthoogte", value: "22 cm" },
       { label: "Stamboom", value: "FCI (Corazón de la Vida)" },
-      { label: "Gezondheid", value: "Getest op patella en SM/CM" },
+      { label: "Gezondheid", value: "Patella en SM/CM gepland" },
     ],
     description:
       "Nacho is onze trotse black-tan reu met een prachtige, volle vacht en een compacte bouw. Speels, nieuwsgierig en vol liefde — precies het karakter dat wij in onze lijn willen doorgeven.",
@@ -42,23 +42,23 @@ export const dogs: Dog[] = [
     name: "Luna",
     role: "Moeder",
     color: "Cream",
-    origin: "Poms Jewels of my heart",
+    origin: "Poms Jewels of My Heart",
     tagline: "A sweet little girl with a big heart",
     image: lunaImg,
     facts: [
       { label: "Geslacht", value: "Teef" },
       { label: "Geboortedatum", value: "18-10-2025" },
-      { label: "Gewicht", value: "± 2,5 kg" },
-      { label: "Schofthoogte", value: "± 24–25 cm" },
-      { label: "Stamboom", value: "FCI (Poms Jewels of my heart)" },
-      { label: "Gezondheid", value: "Getest op patella en SM/CM" },
+      { label: "Gewicht", value: "2,3 kg" },
+      { label: "Schofthoogte", value: "24 cm" },
+      { label: "Stamboom", value: "FCI (Poms Jewels of My Heart)" },
+      { label: "Gezondheid", value: "Getest op patella, SM/CM gepland" },
     ],
     description:
       "Luna is ons zonnetje in huis: een zachte, crèmekleurige teef met een vrolijke blik en een groot hart. Als liefdevolle moeder vormt zij het hart van Oro Del Amor.",
   },
 ];
 
-export const INSTAGRAM_HANDLE = "nacho.thepom_";
+export const INSTAGRAM_HANDLE = "OroDelAmorPoms";
 export const INSTAGRAM_URL = `https://www.instagram.com/${INSTAGRAM_HANDLE}/`;
 /** Uniek Bedrijfsnummer (UBN), verplicht voor fokkers in Nederland. */
 export const UBN_NUMBER = "8976923";

@@ -3,7 +3,7 @@ import { Heart, ShieldCheck, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Crown, Ornament, SectionHeading } from "@/components/site/Ornament";
 import logo from "@/assets/oro-del-amor-logo-nieuw.png";
-import aboutHome from "@/assets/about-home.jpg";
+import aboutHome from "@/assets/nacho-op-de-bank.jpg.asset.json";
 import puppies from "@/assets/puppies.jpg";
 import { dogs } from "@/data/dogs";
 import { NewsCarousel } from "@/components/site/NewsCarousel";
@@ -22,6 +22,8 @@ export const Route = createFileRoute("/")({
         property: "og:description",
         content: "Pomeranians gefokt met liefde, excellence en passie. Ontmoet onze honden en pups.",
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Index,
@@ -36,7 +38,7 @@ const pillars = [
   {
     icon: ShieldCheck,
     title: "Excellence",
-    text: "Ouderdieren met FCI-stamboom, getest op alle eisen die gelden binnen het fokreglement.",
+    text: "Ouderdieren met FCI-stamboom, met zorgvuldige gezondheidsonderzoeken volgens het fokreglement.",
   },
   {
     icon: Sparkles,
@@ -146,11 +148,11 @@ function Index() {
       <section className="bg-beige text-beige-foreground">
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-24 md:grid-cols-2 md:gap-20">
           <img
-            src={aboutHome}
-            alt="Pomeranian pup wordt liefdevol vastgehouden op de bank"
+            src={aboutHome.url}
+            alt="Nacho ligt op een zacht kleed op de bank"
             loading="lazy"
-            width={1200}
-            height={1408}
+            width={1440}
+            height={1920}
             className="w-full"
           />
           <div>

@@ -21,3 +21,6 @@
 - [x] Wachtlijst-PDF: voorblad met groot logo en introductie, vragen vanaf pagina 2, dankblok met groet en telefoonnummer
 - [x] Wachtlijst: aanmelder krijgt automatisch een bevestigingsmail met de PDF (via Strato, alleen op orodelamorpoms.nl)
 - [ ] Wacht op klant: berichten rechtstreeks naar info@orodelamorpoms.nl (betaald abonnement + domein koppelen nodig)
+
+- [x] Profielposters en feiten Nacho/Luna, Instagram en ras-schofthoogte bijwerken
+- [x] Nieuwe foto’s bij Een warm begin, Een zorgeloze start en Ons verhaal plaatsen en controleren

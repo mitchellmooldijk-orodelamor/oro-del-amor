@@ -4,7 +4,7 @@ import { PageHero } from "@/components/site/PageHero";
 import { SectionHeading } from "@/components/site/Ornament";
 import { Button } from "@/components/ui/button";
 import { WaitlistForm } from "@/components/site/WaitlistForm";
-import puppies from "@/assets/puppies.jpg";
+import jillMetNacho from "@/assets/jill-met-nacho.jpg.asset.json";
 
 export const Route = createFileRoute("/pups")({
   head: () => ({
@@ -86,7 +86,7 @@ function Pups() {
               ))}
             </ul>
           </div>
-          <img src={puppies} alt="Drie Pomeranian pups" loading="lazy" width={1200} height={1200} className="w-full" />
+          <img src={jillMetNacho.url} alt="Jill houdt Nacho liefdevol in haar armen" loading="lazy" width={1440} height={1920} className="w-full" />
         </div>
       </section>
 

@@ -14,6 +14,8 @@ export const Route = createFileRoute("/onze-honden")({
       },
       { property: "og:title", content: "Onze honden — Nacho & Luna" },
       { property: "og:description", content: "De ouderdieren van kennel Oro Del Amor, met FCI-stamboom." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: OnzeHonden,

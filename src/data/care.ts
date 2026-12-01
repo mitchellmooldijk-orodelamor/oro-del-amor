@@ -112,7 +112,7 @@ export const CARE_DISCLAIMER =
 export const breedFacts = [
   { label: "Officiële naam", value: "Dwergkees (Pomeranian)" },
   { label: "FCI-rasgroep", value: "Groep 5 · standaard nr. 97" },
-  { label: "Schofthoogte", value: "ongeveer 18–22 cm" },
+  { label: "Schofthoogte", value: "18–24 cm" },
   { label: "Gewicht", value: "ongeveer 1,9–3,5 kg" },
   { label: "Levensverwachting", value: "gemiddeld 12–16 jaar" },
   { label: "Vacht", value: "Dubbele vacht, veel kleuren" },
