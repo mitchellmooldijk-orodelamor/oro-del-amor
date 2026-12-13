@@ -25,12 +25,12 @@ describe("dog profiles", () => {
     expect(fact("Luna", "Gezondheid")).toBe("Getest op patella, SM/CM gepland");
   });
 
-  it("Nacho weighs 2.2 kg", () => {
-    expect(fact("Nacho", "Gewicht")).toBe("2,2 kg");
+  it("Nacho weighs 2.4 kg", () => {
+    expect(fact("Nacho", "Gewicht")).toBe("2,4 kg");
   });
 
-  it("Luna weighs 2.3 kg", () => {
-    expect(fact("Luna", "Gewicht")).toBe("2,3 kg");
+  it("Luna weighs 2.7 kg", () => {
+    expect(fact("Luna", "Gewicht")).toBe("2,7 kg");
   });
 
   it("Luna's shoulder height is 24 cm", () => {

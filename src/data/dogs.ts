@@ -28,7 +28,7 @@ export const dogs: Dog[] = [
     facts: [
       { label: "Geslacht", value: "Reu" },
       { label: "Geboortedatum", value: "02-01-2026" },
-      { label: "Gewicht", value: "2,2 kg" },
+      { label: "Gewicht", value: "2,4 kg" },
       { label: "Schofthoogte", value: "22 cm" },
       { label: "Stamboom", value: "FCI (Corazón de la Vida)" },
       { label: "Gezondheid", value: "Patella en SM/CM gepland" },
@@ -48,7 +48,7 @@ export const dogs: Dog[] = [
     facts: [
       { label: "Geslacht", value: "Teef" },
       { label: "Geboortedatum", value: "18-10-2025" },
-      { label: "Gewicht", value: "2,3 kg" },
+      { label: "Gewicht", value: "2,7 kg" },
       { label: "Schofthoogte", value: "24 cm" },
       { label: "Stamboom", value: "FCI (Poms Jewels of My Heart)" },
       { label: "Gezondheid", value: "Getest op patella, SM/CM gepland" },
