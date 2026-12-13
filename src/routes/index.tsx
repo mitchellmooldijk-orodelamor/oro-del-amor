@@ -148,7 +148,7 @@ function Index() {
       <section className="bg-beige text-beige-foreground">
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-24 md:grid-cols-2 md:gap-20">
           <img
-            src={aboutHome.url}
+            src={`https://oro-del-amor.lovable.app${aboutHome.url}`}
             alt="Nacho ligt op een zacht kleed op de bank"
             loading="lazy"
             width={1440}

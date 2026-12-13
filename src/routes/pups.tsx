@@ -86,7 +86,7 @@ function Pups() {
               ))}
             </ul>
           </div>
-          <img src={jillMetNacho.url} alt="Jill houdt Nacho liefdevol in haar armen" loading="lazy" width={1440} height={1920} className="w-full" />
+          <img src={`https://oro-del-amor.lovable.app${jillMetNacho.url}`} alt="Jill houdt Nacho liefdevol in haar armen" loading="lazy" width={1440} height={1920} className="w-full" />
         </div>
       </section>
 

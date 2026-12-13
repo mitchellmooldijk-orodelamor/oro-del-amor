@@ -145,7 +145,7 @@ function OverOns() {
       {/* Luna */}
       <section className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-24 md:grid-cols-2 md:gap-20">
         <img
-          src={nachoHuisje.url}
+          src={`https://oro-del-amor.lovable.app${nachoHuisje.url}`}
           alt="Nacho voor zijn houten huisje met zijn puppycursus-certificaat"
           loading="lazy"
           width={1440}
