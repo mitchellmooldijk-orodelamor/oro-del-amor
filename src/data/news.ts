@@ -1,5 +1,4 @@
 import logo from "@/assets/oro-del-amor-logo-nieuw.png";
-import lunaNachoImg from "@/assets/luna-nacho-kussen.jpg";
 import lunaImg from "@/assets/luna-profiel-oro-del-amor.png";
 import puppies from "@/assets/puppies.jpg";
 
@@ -35,15 +34,6 @@ export const news: NewsItem[] = [
     image: puppies,
     imageAlt: "Drie Pomeranian pups in een linnen mand",
     link: { to: "/wachtlijst", label: "Op de wachtlijst" },
-  },
-  {
-    id: "gezondheid",
-    category: "Gezondheid",
-    title: "Nacho en Luna getest",
-    text: "Nacho en Luna zijn allebei getest op patella en SM/CM. Gezondheid staat bij ons altijd voorop.",
-    image: lunaNachoImg,
-    imageAlt: "Luna en Nacho samen op een zacht kussen",
-    link: { to: "/onze-honden", label: "Ontmoet onze honden" },
   },
   {
     id: "luna",
