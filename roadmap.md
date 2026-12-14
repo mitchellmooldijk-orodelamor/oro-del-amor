@@ -24,3 +24,4 @@
 
 - [x] Profielposters en feiten Nacho/Luna, Instagram en ras-schofthoogte bijwerken
 - [x] Nieuwe foto’s bij Een warm begin, Een zorgeloze start en Ons verhaal plaatsen en controleren
+- [x] Nieuw rond kennellogo op de website, in de wachtlijst-PDF en als browsertab-pictogram
