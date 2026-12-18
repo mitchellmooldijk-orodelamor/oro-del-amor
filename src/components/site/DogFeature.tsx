@@ -56,9 +56,9 @@ export function DogFeature({ dog, reverse = false, showRvbLink = false }: { dog:
             target="_blank"
             rel="noopener noreferrer"
             aria-label={`Bekijk gezondheidstesten & stamboom van ${dog.name} bij RvB (opent in nieuw tabblad)`}
-            className="mt-6 inline-flex max-w-full items-center justify-center border border-primary/60 bg-card px-5 py-3 text-center font-display text-xs leading-relaxed tracking-[0.12em] text-primary uppercase transition-colors hover:bg-primary/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+            className="mt-6 inline-flex max-w-full items-center justify-center bg-gold animate-shimmer px-5 py-3 text-center font-display text-xs leading-relaxed tracking-[0.12em] text-primary-foreground uppercase shadow-glow transition-[filter] hover:brightness-110 motion-reduce:animate-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
           >
-            Gezondheidstesten & stamboom (RvB) ↗
+            Gezondheidstesten & stamboom (RvB)
           </a>
         )}
 
