@@ -33,7 +33,7 @@ function OnzeHonden() {
       <div className="mx-auto max-w-6xl space-y-28 px-5 py-24">
         {dogs.map((dog, i) => (
           <div key={dog.slug}>
-            <DogFeature dog={dog} reverse={i % 2 === 1} />
+            <DogFeature dog={dog} reverse={i % 2 === 1} showRvbLink />
             {i < dogs.length - 1 && <Ornament className="mt-28" />}
           </div>
         ))}

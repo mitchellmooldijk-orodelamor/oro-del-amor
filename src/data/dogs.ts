@@ -10,6 +10,7 @@ export type Dog = {
   origin: string;
   tagline: string;
   image: string;
+  rvbUrl: string;
   facts: { label: string; value: string }[];
   description: string;
   /** Toont bij het profiel een verwijzing naar de dekvoorwaarden op /faq#dekreu. */
@@ -25,6 +26,7 @@ export const dogs: Dog[] = [
     origin: "Corazón de la Vida",
     tagline: "Compact, kleine bouw — lief, speels karakter",
     image: nachoImg,
+    rvbUrl: "https://www.dutchdogdata.nl/Home/Details/2013992",
     facts: [
       { label: "Geslacht", value: "Reu" },
       { label: "Geboortedatum", value: "02-01-2026" },
@@ -45,6 +47,7 @@ export const dogs: Dog[] = [
     origin: "Poms Jewels of My Heart",
     tagline: "A sweet little girl with a big heart",
     image: lunaImg,
+    rvbUrl: "https://www.dutchdogdata.nl/Home/Details/2020390",
     facts: [
       { label: "Geslacht", value: "Teef" },
       { label: "Geboortedatum", value: "18-10-2025" },

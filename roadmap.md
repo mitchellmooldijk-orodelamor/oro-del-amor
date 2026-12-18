@@ -1,4 +1,5 @@
 # Roadmap
+- [x] Onze honden: eigen RvB-knop voor gezondheidstesten en stamboom bij Nacho en Luna
 - [x] Design system zwart/goud/beige + fonts
 - [x] Pagina's: Home, Wie zijn wij, Onze honden, Pups, Ons verhaal, FAQ, Contact
 - [x] Logo, Nacho- en Luna-foto's, favicon

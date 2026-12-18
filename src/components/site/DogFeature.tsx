@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 import type { Dog } from "@/data/dogs";
 import { cn } from "@/lib/utils";
 
-export function DogFeature({ dog, reverse = false }: { dog: Dog; reverse?: boolean }) {
+export function DogFeature({ dog, reverse = false, showRvbLink = false }: { dog: Dog; reverse?: boolean; showRvbLink?: boolean }) {
   return (
     <article
       className={cn(
@@ -49,6 +49,18 @@ export function DogFeature({ dog, reverse = false }: { dog: Dog; reverse?: boole
             </div>
           ))}
         </dl>
+
+        {showRvbLink && (
+          <a
+            href={dog.rvbUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`Bekijk gezondheidstesten & stamboom van ${dog.name} bij RvB (opent in nieuw tabblad)`}
+            className="mt-6 inline-flex max-w-full items-center justify-center border border-primary/60 bg-card px-5 py-3 text-center font-display text-xs leading-relaxed tracking-[0.12em] text-primary uppercase transition-colors hover:bg-primary/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+          >
+            Gezondheidstesten & stamboom (RvB) ↗
+          </a>
+        )}
 
         {dog.availableAsStud && (
           <div className="mt-6 border border-primary/40 bg-card px-5 py-5">
