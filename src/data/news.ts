@@ -1,6 +1,7 @@
 import logo from "@/assets/oro-del-amor-logo-nieuw.png";
 import lunaImg from "@/assets/luna-profiel-oro-del-amor.png";
 import puppies from "@/assets/puppies.jpg";
+import { gallery } from "@/data/gallery";
 
 export type NewsItem = {
   id: string;
@@ -12,11 +13,21 @@ export type NewsItem = {
   text: string;
   image: string;
   imageAlt: string;
-  link?: { to: "/contact" | "/pups" | "/faq" | "/onze-honden" | "/wie-zijn-wij" | "/wachtlijst"; label: string };
+  link?: { to: "/contact" | "/pups" | "/faq" | "/onze-honden" | "/wie-zijn-wij" | "/wachtlijst" | "/galerij"; label: string };
 };
 
 /** Nieuwste bericht bovenaan; de carrousel op de homepagina toont ze in deze volgorde. */
 export const news: NewsItem[] = [
+  {
+    id: "galerij",
+    category: "Nieuws",
+    date: "December 2026",
+    title: "Bekijk onze hondjes in onze galerij",
+    text: "Onze galerij staat online! Geniet mee van de foto's en filmpjes van onze hondjes en neem een kijkje in ons dagelijkse leven.",
+    image: gallery[8]?.image ?? logo,
+    imageAlt: "Nacho en Luna samen",
+    link: { to: "/galerij", label: "Bekijk onze galerij" },
+  },
   {
     id: "website-online",
     category: "Nieuws",

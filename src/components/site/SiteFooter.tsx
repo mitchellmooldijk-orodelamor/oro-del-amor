@@ -39,6 +39,7 @@ export function SiteFooter() {
           {[
             { to: "/wie-zijn-wij", label: "Wie zijn wij" },
             { to: "/onze-honden", label: "Onze honden" },
+            { to: "/galerij", label: "Galerij" },
             { to: "/pups", label: "Pups" },
             { to: "/wachtlijst", label: "Wachtlijst" },
             { to: "/het-ras", label: "Het ras" },

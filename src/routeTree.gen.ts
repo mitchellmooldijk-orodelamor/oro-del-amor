@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as FaqRouteImport } from './routes/faq'
+import { Route as GalerijRouteImport } from './routes/galerij'
 import { Route as HetRasRouteImport } from './routes/het-ras'
 import { Route as OnzeHondenRouteImport } from './routes/onze-honden'
 import { Route as OverOnsRouteImport } from './routes/over-ons'
@@ -32,6 +33,11 @@ const ContactRoute = ContactRouteImport.update({
 const FaqRoute = FaqRouteImport.update({
   id: '/faq',
   path: '/faq',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GalerijRoute = GalerijRouteImport.update({
+  id: '/galerij',
+  path: '/galerij',
   getParentRoute: () => rootRouteImport,
 } as any)
 const HetRasRoute = HetRasRouteImport.update({
@@ -69,6 +75,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/contact': typeof ContactRoute
   '/faq': typeof FaqRoute
+  '/galerij': typeof GalerijRoute
   '/het-ras': typeof HetRasRoute
   '/onze-honden': typeof OnzeHondenRoute
   '/over-ons': typeof OverOnsRoute
@@ -80,6 +87,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/contact': typeof ContactRoute
   '/faq': typeof FaqRoute
+  '/galerij': typeof GalerijRoute
   '/het-ras': typeof HetRasRoute
   '/onze-honden': typeof OnzeHondenRoute
   '/over-ons': typeof OverOnsRoute
@@ -92,6 +100,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/contact': typeof ContactRoute
   '/faq': typeof FaqRoute
+  '/galerij': typeof GalerijRoute
   '/het-ras': typeof HetRasRoute
   '/onze-honden': typeof OnzeHondenRoute
   '/over-ons': typeof OverOnsRoute
@@ -105,6 +114,7 @@ export interface FileRouteTypes {
     | '/'
     | '/contact'
     | '/faq'
+    | '/galerij'
     | '/het-ras'
     | '/onze-honden'
     | '/over-ons'
@@ -116,6 +126,7 @@ export interface FileRouteTypes {
     | '/'
     | '/contact'
     | '/faq'
+    | '/galerij'
     | '/het-ras'
     | '/onze-honden'
     | '/over-ons'
@@ -127,6 +138,7 @@ export interface FileRouteTypes {
     | '/'
     | '/contact'
     | '/faq'
+    | '/galerij'
     | '/het-ras'
     | '/onze-honden'
     | '/over-ons'
@@ -139,6 +151,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   ContactRoute: typeof ContactRoute
   FaqRoute: typeof FaqRoute
+  GalerijRoute: typeof GalerijRoute
   HetRasRoute: typeof HetRasRoute
   OnzeHondenRoute: typeof OnzeHondenRoute
   OverOnsRoute: typeof OverOnsRoute
@@ -168,6 +181,13 @@ declare module '@tanstack/react-router' {
       path: '/faq'
       fullPath: '/faq'
       preLoaderRoute: typeof FaqRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/galerij': {
+      id: '/galerij'
+      path: '/galerij'
+      fullPath: '/galerij'
+      preLoaderRoute: typeof GalerijRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/het-ras': {
@@ -219,6 +239,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   ContactRoute: ContactRoute,
   FaqRoute: FaqRoute,
+  GalerijRoute: GalerijRoute,
   HetRasRoute: HetRasRoute,
   OnzeHondenRoute: OnzeHondenRoute,
   OverOnsRoute: OverOnsRoute,

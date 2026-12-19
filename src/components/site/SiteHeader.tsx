@@ -6,6 +6,7 @@ const nav = [
   { to: "/", label: "Home" },
   { to: "/wie-zijn-wij", label: "Wie zijn wij" },
   { to: "/onze-honden", label: "Onze honden" },
+  { to: "/galerij", label: "Galerij" },
   { to: "/pups", label: "Pups" },
   { to: "/het-ras", label: "Het ras" },
   { to: "/over-ons", label: "Ons verhaal" },
