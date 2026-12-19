@@ -9,6 +9,13 @@ import photo7 from "@/assets/galerij-nacho-in-zijn-mand.jpg.asset.json";
 import photo8 from "@/assets/galerij-nacho-en-luna-samen.jpg.asset.json";
 import movie from "@/assets/galerij-hondjes-in-beweging.mp4.asset.json";
 import poster from "@/assets/galerij-hondjes-in-beweging.jpg.asset.json";
+import walkNacho from "@/assets/galerij-nacho-tijdens-de-wandeling.jpg.asset.json";
+import walkLuna from "@/assets/galerij-luna-tijdens-de-wandeling.jpg.asset.json";
+import christmasNacho from "@/assets/galerij-nacho-bij-de-kerstboom.jpg.asset.json";
+import christmasTogether from "@/assets/galerij-samen-in-kerstsfeer.jpg.asset.json";
+import christmasDogs from "@/assets/galerij-onze-hondjes-met-kerst.jpg.asset.json";
+import houseNacho from "@/assets/galerij-nacho-in-zijn-huisje.jpg.asset.json";
+import sunshineLuna from "@/assets/galerij-luna-in-de-zon.jpg.asset.json";
 
 const assetUrl = (url: string) => new URL(url, "https://oro-del-amor.lovable.app").href;
 
@@ -25,4 +32,11 @@ export const gallery: GalleryItem[] = [
   { title: "Nacho in zijn mand", image: assetUrl(photo7.url) },
   { title: "Nacho en Luna samen", image: assetUrl(photo8.url) },
   { title: "Onze hondjes in beweging", image: assetUrl(poster.url), video: assetUrl(movie.url) },
+  { title: "Nacho tijdens de wandeling", image: assetUrl(walkNacho.url) },
+  { title: "Luna tijdens de wandeling", image: assetUrl(walkLuna.url) },
+  { title: "Nacho bij de kerstboom", image: assetUrl(christmasNacho.url) },
+  { title: "Samen in kerstsfeer", image: assetUrl(christmasTogether.url) },
+  { title: "Onze hondjes met kerst", image: assetUrl(christmasDogs.url) },
+  { title: "Nacho in zijn huisje", image: assetUrl(houseNacho.url) },
+  { title: "Luna in de zon", image: assetUrl(sunshineLuna.url) },
 ];
