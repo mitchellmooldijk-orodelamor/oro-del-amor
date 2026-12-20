@@ -15,6 +15,7 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { FloatingWhatsApp } from "@/components/site/FloatingWhatsApp";
+import { ADDRESS_CITY, CONTACT_EMAIL, INSTAGRAM_URL } from "@/data/dogs";
 
 function NotFoundComponent() {
   return (
@@ -78,6 +79,21 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   head: () => ({
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          name: "Oro Del Amor Pomeranians",
+          url: "https://orodelamorpoms.nl/",
+          description: "Pomeranian kennel in Nieuwerkerk aan den IJssel. Bezoek uitsluitend op afspraak.",
+          email: CONTACT_EMAIL,
+          address: { "@type": "PostalAddress", addressLocality: ADDRESS_CITY, addressCountry: "NL" },
+          sameAs: [INSTAGRAM_URL],
+        }),
+      },
+    ],
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },

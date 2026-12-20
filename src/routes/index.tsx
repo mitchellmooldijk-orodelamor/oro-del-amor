@@ -11,11 +11,11 @@ import { NewsCarousel } from "@/components/site/NewsCarousel";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Oro Del Amor Pomeranians — Pomeranians met een gouden hart" },
+      { title: "Pomeranian kennel in Nieuwerkerk aan den IJssel | Oro Del Amor" },
       {
         name: "description",
         content:
-          "Kennel Oro Del Amor fokt Pomeranians met liefde, passie en oog voor gezondheid. Ontmoet Nacho en Luna en ontdek onze pups.",
+          "Oro Del Amor is een Pomeranian kennel in Nieuwerkerk aan den IJssel. Ontmoet Nacho en Luna, lees over onze pups met FCI-stamboom en onze wachtlijst.",
       },
       { property: "og:title", content: "Oro Del Amor Pomeranians" },
       {

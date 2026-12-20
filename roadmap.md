@@ -1,4 +1,6 @@
 # Roadmap
+- [x] Google-vindbaarheid: openbare sitemap met alle tien pagina’s, verwijzing in robots.txt, lokale homepage-titel en kennelgegevens voor zoekmachines
+- [ ] Google-posities en zoekopdrachten controleren zodra Google Search Console beschikbaar is; publicatie op Netlify door eigenaar controleren
 - [x] Galerij met negen aangeleverde foto’s en één filmpje, vergroting, menuverwijzingen en nieuwsbericht
 - [x] Onze honden: eigen RvB-knop voor gezondheidstesten en stamboom bij Nacho en Luna
 - [x] Design system zwart/goud/beige + fonts
