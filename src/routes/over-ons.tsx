@@ -87,7 +87,7 @@ function OverOns() {
           <Chapter eyebrow="Waar het begon" title="Het begon allemaal met Vino">
             <Paragraphs
               items={[
-                "Toen wij Vino kochten, waren we vooral verliefd. Een prachtig klein Pomeriaantje dat ons hart direct had veroverd. We kochten hem destijds zonder stamboom, zonder echt te beseffen hoeveel invloed dat uiteindelijk op zijn gezondheid en ons leven zou hebben.",
+                "Toen wij Vino kochten, waren we vooral verliefd. Een prachtige kleine Pomeranian die ons hart direct had veroverd. We kochten hem destijds zonder stamboom, zonder echt te beseffen hoeveel invloed dat uiteindelijk op zijn gezondheid en ons leven zou hebben.",
                 "Helaas kregen we te maken met verschillende gezondheidsproblemen. De zorgen om Vino, de behandelingen, dierenartsbezoeken en de hoge medische kosten hebben ons laten ervaren hoe ingrijpend gezondheidsproblemen bij een hond kunnen zijn. Het was een periode waarin we niet alleen veel geld, maar vooral ook veel emoties en zorgen hebben gekend.",
                 "We zouden Vino voor geen goud willen missen. Hij heeft ons ontzettend veel liefde gegeven. Maar zijn verhaal heeft ons ook iets belangrijks geleerd: achter een mooi uiterlijk moet een gezonde hond staan. En achter iedere verantwoorde fok moet een bewuste keuze zitten.",
                 "We zijn ons steeds meer gaan verdiepen in het ras, erfelijke aandoeningen, gezondheidsonderzoeken, stambomen en verantwoord fokken. We wilden begrijpen waar de risico’s vandaan komen en vooral wat je als fokker kunt doen om deze risico’s zo veel mogelijk te beperken.",
@@ -133,7 +133,7 @@ function OverOns() {
             <Paragraphs
               items={[
                 "Met de komst van Nacho kreeg onze liefde voor het Pomeranian-ras een nieuwe dimensie.",
-                "Nacho is een klein, compact en ontzettend lief Pomeriaantje met een speels karakter. Zijn vrolijke aanwezigheid en bijzondere uitstraling hebben onze passie alleen maar verder versterkt.",
+                "Nacho is een kleine, compacte en ontzettend lieve Pomeranian met een speels karakter. Zijn vrolijke aanwezigheid en bijzondere uitstraling hebben onze passie alleen maar verder versterkt.",
                 "Met zijn FCI-stamboom en de aandacht voor zijn gezondheid vormt hij een belangrijk onderdeel van onze toekomstplannen. We kijken niet alleen naar zijn uiterlijk, maar vinden zijn achtergrond, gezondheid en karakter minstens zo belangrijk.",
                 "Nacho staat voor een nieuw hoofdstuk: een toekomst waarin we onze liefde voor dit prachtige ras willen combineren met kennis en verantwoordelijkheid.",
               ]}
