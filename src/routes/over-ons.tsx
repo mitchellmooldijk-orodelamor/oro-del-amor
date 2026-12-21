@@ -197,6 +197,7 @@ function OverOns() {
               muted
               items={[
                 "Wij zullen nooit beloven dat een hond honderd procent vrij is van gezondheidsproblemen. Dat zou niet eerlijk en niet realistisch zijn.",
+                "Naast beloftes die we niet kunnen waarmaken, kunnen we ook geen garantie bieden op zaken die we niet volledig kunnen beïnvloeden, zoals de gezondheid en ontwikkeling van een hond.",
                 "Wat we wél kunnen beloven, is dat we ons uiterste best doen om gezondheidsrisico’s zo veel mogelijk te beperken. Door ons te blijven verdiepen in het ras, passende gezondheidsonderzoeken uit te voeren, bewuste combinaties te maken en open te zijn over de achtergrond van onze honden.",
               ]}
             />
