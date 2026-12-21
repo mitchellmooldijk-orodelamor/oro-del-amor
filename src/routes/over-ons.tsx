@@ -157,6 +157,7 @@ function OverOns() {
             <Paragraphs
               items={[
                 "Ook Luna heeft een bijzondere plek binnen ons gezin en onze kennel.",
+                "Luna komt uit Italië en heeft een FCI-stamboom. Met haar afkomst brengt ze een nieuwe bloedlijn binnen onze fokplannen, waarmee we zorgvuldig en verantwoord verder kunnen bouwen aan de toekomst van het ras.",
                 "Met haar lieve uitstraling, zachte karakter en prachtige verschijning heeft ze ons hart veroverd. We zien in haar een waardevolle toevoeging aan onze kennel en hopen haar in de toekomst een mooie rol te kunnen geven binnen onze fokplannen.",
                 "Voor ons is Luna veel meer dan alleen een toekomstige moederhond. Haar welzijn, gezondheid en geluk staan altijd voorop. We willen haar de tijd en aandacht geven die ze verdient en pas wanneer alles verantwoord en passend is, kijken we naar een eventueel nestje.",
               ]}
